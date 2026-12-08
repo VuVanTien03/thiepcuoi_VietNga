@@ -142,9 +142,11 @@ describe('Two-Page Soft Green Wedding Invitation & Cloud Parting Transition', ()
     );
 
     expect(await screen.findByText('TRÂN TRỌNG KÍNH MỜI')).toBeInTheDocument();
-    expect(screen.getByText('16 GIỜ 30 | THỨ BẢY | 26.12.2026')).toBeInTheDocument();
+    expect(screen.getByText('17 GIỜ 00 | THỨ BẢY | 26.12.2026')).toBeInTheDocument();
     expect(screen.getByText('Bữa Tiệc')).toBeInTheDocument();
+    expect(screen.getByText('17:00')).toBeInTheDocument();
     expect(screen.getByText('Hôn Lễ')).toBeInTheDocument();
+    expect(screen.getByText('12:30')).toBeInTheDocument();
     expect(screen.getByText('Ông Vũ Văn Chín')).toBeInTheDocument();
     expect(screen.getByText('Bà Nguyễn Thị Thắng')).toBeInTheDocument();
     expect(screen.getByText('Ông Nguyễn Văn Trường')).toBeInTheDocument();
